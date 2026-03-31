@@ -1,0 +1,5 @@
+{
+  "name": "Estate - Micro-Equity Real Estate",
+  "description": "A premium micro-equity real estate platform for Uzbekistan, supporting UZ, RU, and EN.",
+  "requestFramePermissions": ["camera"]
+}
